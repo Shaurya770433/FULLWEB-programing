@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title></title>
+       <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+       <style>
+
+        .navigation{
+            background-color: black;
+            padding: 20px;
+            display: flex;
+            gap: 400px;
+        }
+
+        .link{
+            color: whitesmoke;
+            text-decoration: none;
+            display: flex;
+            gap: 80px;
+        }
+
+        button{
+            background-color: white;
+            color: black;
+            font-weight: bold;
+            border-radius: 20px;
+        }
+
+        .body{
+           display: flex;
+           justify-content: left;
+           padding: 40px;
+           flex-direction: row-reverse;
+           gap: 90px;
+        }
+
+       .Image{
+        border-radius: 30px;
+        width: 100px;
+        height: 100px;
+       }
+
+       .parent{
+        padding-top: 100px;
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        padding-bottom: 400px;
+       }
+
+       footer{
+        background-color: black;
+        color: white;
+        padding: 30px;
+        justify-content: first baseline;
+       }
+
+       footer .footer-cointainer{
+          max-width: 1200px;
+          margin: auto;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: space-around;
+       }
+
+       footer .footer-section{
+         flex: 250px;
+         margin: 15px;
+       }
+
+       footer h3{
+        margin-bottom: 15px;
+        font-size: 20px;
+        border-bottom: 2px solid whitesmoke;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+
+     .social-icons a{
+        margin: 10px;
+        color: whitesmoke;
+        font-size: 22px;
+        transition: color 0.3s;
+     }
+
+     .social-icons a :hover{
+        color: whitesmoke;
+     }
+
+     footer .copyright{
+        margin-top: 20px;
+        font-size: 14px;
+        color: white;
+     }
+
+       </style>
+    </head>
+    <body>
+        
+      <div class="navigation">
+
+        <div class="link">
+       <a>About me</a>
+       <a>portpholio</a>
+       <a>blog</a>
+       <a>contact</a>
+        </div>
+
+        <div>
+            <button> contact no. : +91 95042 290690</button>
+        </div>
+
+      </div>
+
+     <div class="body">
+
+        <div class="Image">
+          <img src="me_Shaurya.jpg" alt="" style="width: 300px; height: 250px; border-radius: 300px;">
+        </div>
+
+        <div>
+          <h3 class="title">Shaurya</h3>
+          <p class="para">I am a programer. <br> I am from India in bihar at patna. I sudy in DBA. And I am also a student of programer</p>
+        </div>
+        
+     </div>
+
+     <div style="justify-content: center; display: flex;  padding-top: 100px;">
+        <h1>Resturant rated by me</h1>
+     </div>
+
+
+      <div class="parent">
+        <div class="card" style="width: 350px; height: 200px;">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.-0139teGFhv8OWPBw9jQHAHaE8?pid=Api&P=0&h=180" alt="" class="card-img-top">
+        <div class="card-body">
+        <h3 class="card-title">Born & Raised</h3>
+        <p class="card-text">Housed in a brass-plated dining room in San Diego's Little Italy, Born & Raised brings a little glitz and glamour to the traditional steakhouse. Guests dine in tufted leather booths with swanky marble tops while under the watchful eye </p>
+        <button class="btn btn-dark">Visit site</button>
+        </div>
+        </div>
+
+
+        <div class="card" style="width: 350px; height: 200px;">
+        <img src="https://bdc2020.o0bc.com/wp-content/uploads/2020/06/Bostonia-Public-House.jpg" alt="" class="card-img-top">
+        <div class="card-body">
+        <h3 class="card-title">Bostonia <br> public house</h3>
+        <p class="card-text">These Boston restaurants have officially reopened for outdoor dining</p>
+        <button class="btn btn-dark">Visit site</button>
+        </div>
+        </div>
+
+        <div class="card" style="width: 350px; height: 200px;">
+        <img src="https://i.pinimg.com/originals/68/00/af/6800af9df62af42dd0d79a1d13be19dd.png" alt="" class="card-img-top">
+        <div class="card-body">
+        <h3 class="card-title">Tusk</h3>
+        <p class="card-text">Джессика Хелгерсон Дизайн Интерьера</p>
+        <button class="btn btn-dark">Visit site</button>
+        </div>
+        </div>
+
+      </div>
+
+      <footer>
+
+       <div class="footer-cointainer">
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p><i class="fas fa-map-marker-alt">123 webdevlopment City</i></p>
+            <p><i class="fas fa-phone">+91 3848 47738</i></p>
+            <p><i class="fas fa-envelop">info@webdevlopment.com</i></p>
+        </div>
+
+       </div>
+
+       <div class="social-icons">
+
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+
+       </div>
+
+       <div class="copyright">
+        ©️ 2025 web academy, Footer
+       </div>
+
+
+      </footer>
+
+
+    </body>
+</html>
